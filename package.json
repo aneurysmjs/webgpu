@@ -11,8 +11,8 @@
     "build": "vite build",
     "preview": "vite preview",
     "lint": "oxlint .",
-    "format": "prettier --write . && oxlint --fix .",
-    "check": "prettier --check ."
+    "format": "oxfmt . && oxlint --fix .",
+    "check": "oxfmt --check ."
   },
   "dependencies": {
     "@base-ui/react": "^1.10.0",
@@ -69,7 +69,6 @@
       "@types/react-dom",
       "@vitejs/plugin-react",
       "nitro",
-      "prettier",
       "react",
       "react-dom",
       "tailwindcss",
